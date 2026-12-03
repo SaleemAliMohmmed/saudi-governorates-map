@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #0f6b4f;
+  --brand-hover: #0b5a42;
+  --brand-ring: rgba(15, 107, 79, 0.15);
+  --bg: #f5f4f0;
+}
+
+html,
+body {
+  font-family: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-stone-200 bg-white p-5 shadow-sm;
+  }
+  .btn-primary {
+    @apply rounded-xl px-4 py-3 text-sm font-extrabold text-white shadow-sm transition focus:outline-none focus:ring-4;
+    background: var(--brand);
+    --tw-ring-color: var(--brand-ring);
+  }
+  .btn-primary:hover {
+    background: var(--brand-hover);
+  }
+  .btn-secondary {
+    @apply rounded-xl border border-stone-300 bg-white px-3 py-2.5 text-xs font-bold text-stone-700 transition hover:bg-stone-50;
+  }
+}

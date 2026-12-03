@@ -1,0 +1,84 @@
+.game-map {
+  width: 100%;
+  height: 100%;
+  background: #eef0ec;
+  font-family: inherit;
+}
+
+/* Leaflet controls in an RTL page */
+.leaflet-container {
+  direction: ltr;
+}
+.leaflet-tile-pane {
+  opacity: 0.55;
+  filter: saturate(0.6);
+}
+/* Undo Tailwind preflight (img, svg { max-width:100%; height:auto }) inside the map */
+.leaflet-container img,
+.leaflet-container svg {
+  max-width: none !important;
+  max-height: none !important;
+}.leaflet-control-attribution {
+  direction: rtl;
+  font-size: 10px;
+  background: rgba(255, 255, 255, 0.75) !important;
+}
+.leaflet-bar a {
+  color: #3a3832;
+}
+.leaflet-control-zoom {
+  border: 1px solid #e2ded5 !important;
+  border-radius: 10px !important;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* Hover tooltip */
+.gov-tooltip {
+  direction: rtl;
+  font-family: inherit;
+  background: #1c1b18;
+  color: #fff;
+  border: 0;
+  border-radius: 10px;
+  padding: 6px 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  text-align: right;
+}
+.gov-tooltip::before {
+  border-top-color: #1c1b18 !important;
+}
+.gov-tooltip .gt-name {
+  font-weight: 800;
+  font-size: 13px;
+}
+.gov-tooltip .gt-unknown {
+  font-weight: 600;
+  color: #cfcabe;
+}
+.gov-tooltip .gt-region {
+  font-size: 11px;
+  color: #a8a396;
+  margin-top: 1px;
+}
+
+/* Permanent labels for discovered governorates */
+.gov-label-wrap {
+  pointer-events: none;
+}
+.gov-label {
+  display: inline-block;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  font-family: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: #1c1b18;
+  text-shadow:
+    0 0 3px #fff,
+    0 0 3px #fff,
+    0 0 2px #fff;
+}
+.gov-label--missed {
+  color: #b4232a;
+}
