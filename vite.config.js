@@ -12,7 +12,8 @@ export default defineConfig({
   plugins: [
     react(),
     VitePWA({
-      registerType: "prompt",
+      // No "update available" UI exists, so apply new versions automatically.
+      registerType: "autoUpdate",
       includeAssets: ["apple-touch-icon.png", "emblem.svg", "favicon-32.png"],
       manifest: {
         name: "تحدي محافظات السعودية",
