@@ -85,8 +85,4 @@ npm run build
 - [react-confetti](https://www.npmjs.com/package/react-confetti) لاحتفال الفوز
 - خط [IBM Plex Sans Arabic](https://fonts.google.com/specimen/IBM+Plex+Sans+Arabic)
 
-## شكر
-
-المشروع مبني على [arab-countries-maps](https://github.com/Ezadeen-Almoshra/arab-countries-maps) لـ Ezadeen Almoshra.
-
 </div>
