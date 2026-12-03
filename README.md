@@ -7,6 +7,13 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black" alt="React 18">
+  <img src="https://img.shields.io/badge/Leaflet-1.9-199900?logo=leaflet&logoColor=white" alt="Leaflet">
+  <img src="https://img.shields.io/badge/Vite-PWA-646CFF?logo=vite&logoColor=white" alt="Vite PWA">
+  <img src="https://img.shields.io/badge/محافظة-148-0f766e" alt="148 محافظة">
+</p>
+
+<p align="center">
   <a href="https://saleemalimohmmed.github.io/saudi-governorates-map/"><b>▶ العب الآن</b></a>
   &nbsp;·&nbsp;
   <a href="https://saleemalimohmmed.github.io/saudi-governorates-map/">saleemalimohmmed.github.io/saudi-governorates-map</a>
@@ -84,5 +91,10 @@ npm run build
 - [vite-plugin-pwa](https://vite-pwa-org.netlify.app) لميزات تطبيق الويب
 - [react-confetti](https://www.npmjs.com/package/react-confetti) لاحتفال الفوز
 - خط [IBM Plex Sans Arabic](https://fonts.google.com/specimen/IBM+Plex+Sans+Arabic)
+
+## المطوّر
+
+**Saleem Ali Mohammed Qaid**: Full-Stack Engineer & AI Researcher
+[GitHub](https://github.com/SaleemAliMohmmed) · [Email](mailto:engsaleemali65@gmail.com)
 
 </div>
