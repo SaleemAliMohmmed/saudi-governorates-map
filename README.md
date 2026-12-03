@@ -7,7 +7,13 @@
 </p>
 
 <p align="center">
-  <img src="./public/screenshot.png" alt="لقطة من اللعبة: خريطة المملكة وقد لُوّنت فيها ٦٦ محافظة بألوان مناطقها، مع لوحة الإدخال والمؤقت وتقدّم المناطق" width="900">
+  <a href="https://saleemalimohmmed.github.io/saudi-governorates-map/"><b>▶ العب الآن</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://saleemalimohmmed.github.io/saudi-governorates-map/">saleemalimohmmed.github.io/saudi-governorates-map</a>
+</p>
+
+<p align="center">
+  <a href="https://saleemalimohmmed.github.io/saudi-governorates-map/"><img src="./public/screenshot.png" alt="لقطة من اللعبة: خريطة المملكة وقد لُوّنت فيها ٦٦ محافظة بألوان مناطقها، مع لوحة الإدخال والمؤقت وتقدّم المناطق" width="900"></a>
 </p>
 
 ## المزايا
