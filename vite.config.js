@@ -13,7 +13,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: "prompt",
-      includeAssets: ["apple-touch-icon.png"],
+      includeAssets: ["apple-touch-icon.png", "emblem.svg", "favicon-32.png"],
       manifest: {
         name: "تحدي محافظات السعودية",
         short_name: "محافظات السعودية",

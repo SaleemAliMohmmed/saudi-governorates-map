@@ -22,12 +22,11 @@ function useWindowSize() {
 
 function Logo() {
   return (
-    <div className="grid h-10 w-10 place-items-center rounded-xl bg-[color:var(--brand)] text-white shadow-sm">
-      <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" />
-        <path d="M9 4v14M15 6v14" />
-      </svg>
-    </div>
+    <img
+      src={`${import.meta.env.BASE_URL}emblem.svg`}
+      alt="شعار المملكة العربية السعودية"
+      className="h-11 w-11 shrink-0 object-contain"
+    />
   );
 }
 
